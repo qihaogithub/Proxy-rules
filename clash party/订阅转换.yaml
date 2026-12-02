@@ -229,7 +229,7 @@ proxy-groups:
   - icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/US.png
     include-all: true
     exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
-    filter: (?i)美国|洛杉矶|圣何塞|西雅图|USA|US|United States|America|Los Angeles|San Jose|Seattle|🇺🇸
+    filter: (?i)美国|洛杉矶|圣何塞|西雅图|USA|United States|America|Los Angeles|San Jose|Seattle|🇺🇸|\bUS\b|\bUS\d
     name: 美国-自动
     type: url-test
     url: https://www.gstatic.com/generate_204
