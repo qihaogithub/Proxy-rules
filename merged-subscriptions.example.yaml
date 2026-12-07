@@ -1,0 +1,5 @@
+sources:
+  自建单节点:
+    local: true
+  Example:
+    url: 'https://example.com/clash.yaml?token=REPLACE_ME'
